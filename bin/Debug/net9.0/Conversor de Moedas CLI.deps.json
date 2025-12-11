@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Conversor de Moedas CLI/1.0.0": {
+        "runtime": {
+          "Conversor de Moedas CLI.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Conversor de Moedas CLI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
